@@ -1,4 +1,12 @@
+<div align="center">
+
+<img src="assets/logo.svg" alt="Logo" width="140" />
+
 # 🚗 University Carpooling Platform (C++)
+
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+
+</div>
 
 <p align="right">
   <a href="#-plateforme-de-covoiturage-universitaire-c">🇫🇷 Français</a> | <a href="#-university-carpooling-platform-c">🇬🇧 English</a>
